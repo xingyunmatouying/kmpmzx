@@ -359,3 +359,4 @@ books:                                    # Names of the opening books (to be us
   Book1: "./engines/Book1.bin"
   Book: "./engines/Booktest.bin"
   YetAnotherBook: "./engines/yetanotherbook.bin"
+  Tourneys: "./engines/tournm.bin"
